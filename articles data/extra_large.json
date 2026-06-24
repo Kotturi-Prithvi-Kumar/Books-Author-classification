@@ -1,0 +1,37 @@
+{
+    "query": {
+        "teams": [
+            "AAU",
+            "CEISAM",
+            "GEM",
+            "GEPEA",
+            "IECM",
+            "IETR",
+            "IMN",
+            "IRT",
+            "LEMNA",
+            "LS2N",
+            "LTEN",
+            "SECALIM"
+        ],
+        "format": "json",
+        "attributes": [
+            "docid",
+            "title_s",
+            "keyword_s",
+            "abstract_s",
+            "authFullName_s",
+            "producedDate_tdate",
+            "domainAllCode_s"
+        ],
+        "from_": "*",
+        "to": "*",
+        "languages": [
+            "en"
+        ],
+        "sort": "producedDate_tdate desc"
+    },
+    "num_row_per_page": 32,
+    "num_pages": null,
+    "save_dir": "/home/abdelnour/Documents/PFE/code/data/raw/large"
+}
